@@ -1,0 +1,43 @@
+h1{
+    text-align: center;
+    font-size: 60px;
+    
+}
+
+p{
+    font-size: 20px;
+    color: darkslategray;
+    font-weight: 700;
+    line-height: normal;
+}
+
+img{
+    width: 100%;
+    border-radius:  2%;
+    
+}
+
+
+.p2{
+   color: midnightblue; 
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.p2 a{
+    text-decoration: none;
+    color: chocolate;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.p3{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    border: 4
+    px solid rgb(227, 12, 12);
+}
+.p3 a{
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: chocolate;
+    background-color: black;
+}
